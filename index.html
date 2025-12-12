@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dpiqueras-max web</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: radial-gradient(circle, #000000, #0a0a0a, #000000);
+            color: #0ff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 50px;
+            text-shadow: 2px 2px 15px #0ff;
+        }
+
+        .button-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 25px;
+            width: 100%;
+            max-width: 900px;
+        }
+
+        .btn {
+            padding: 18px 25px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-align: center;
+            color: #0ff;
+            background: linear-gradient(135deg, #00ffff, #0066ff);
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.5), 
+                        0 0 30px rgba(0, 102, 255, 0.5);
+        }
+
+        .btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.7), 
+                        0 0 50px rgba(0, 102, 255, 0.7);
+        }
+
+        .btn:active {
+            transform: translateY(0) scale(1);
+        }
+
+        @media (max-width: 500px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>dpiqueras-max web</h1>
+
+    <div class="button-grid">
+
+        <!-- Botones originales -->
+        <button class="btn" onclick="window.location.href='https://mi-proyecto2-vrhs.vercel.app/'">Acertijos Morse</button>
+        <button class="btn" onclick="window.location.href='https://mi-proyecto5.vercel.app/'">Cifrado César</button>
+        <button class="btn" onclick="window.location.href='https://mi-proyecto6.vercel.app/'">Prueba en IFrame</button>
+        <button class="btn" onclick="window.location.href='https://mi-proyecto7.vercel.app/'">Enigma</button>
+        <button class="btn" onclick="window.location.href='https://mi-proyecto4.vercel.app/'">Z340</button>
+        <button class="btn" onclick="window.location.href='https://idiota-sigma.vercel.app/'">Idiota</button>
+        <button class="btn" onclick="window.location.href=' https://100paginas.vercel.app/'">virus</button>
+        <button class="btn" onclick="window.location.href='https://mi-proyectofinal3-ycsz.vercel.app/'">incognito</button>
+
+        <!-- Eaglercraft -->
+        <button class="btn" onclick="
+            (function() {
+                var win = window.open('about:blank', '_blank');
+                var doc = win.document;
+                var iframe = doc.createElement('iframe');
+                iframe.style.width = '100%';
+                iframe.style.height = '100%';
+                iframe.style.border = 'none';
+                iframe.src = 'https://kingssite.vercel.app/precisionbeta2/index.html';
+                doc.body.appendChild(iframe);
+            })();
+        ">Eaglercraft</button>
+
+        <!-- Granny Online -->
+        <button class="btn" onclick="
+            (function() {
+                var win = window.open('about:blank', '_blank');
+                var doc = win.document;
+                var iframe = doc.createElement('iframe');
+                iframe.style.width = '100%';
+                iframe.style.height = '100%';
+                iframe.style.border = 'none';
+                iframe.src = 'https://www.granny-online.com/#google_vignette/';
+                doc.body.appendChild(iframe);
+            })();
+        ">Granny Online</button>
+
+        <!-- Subway Surfers (iframe) -->
+        <button class="btn" onclick="
+            (function() {
+                var win = window.open('about:blank', '_blank');
+                var doc = win.document;
+                var iframe = doc.createElement('iframe');
+                iframe.style.width = '100%';
+                iframe.style.height = '100%';
+                iframe.style.border = 'none';
+                iframe.src = 'https://subwaysurfersonline.es/';
+                doc.body.appendChild(iframe);
+            })();
+        ">Subway Surfers (iframe)</button>
+
+        <!-- Subway Surfers directo -->
+        <button class="btn" onclick="
+            var win = window.open('about:blank', '_blank');
+            win.location.href = 'https://subwaysurfersonline.es/';
+        ">Subway Surfers</button>
+
+        <!-- CrazyGames directo -->
+        <button class="btn" onclick="
+            var win = window.open('about:blank', '_blank');
+            win.location.href = 'https://www.crazygames.com/';
+        ">CrazyGames</button>
+
+    </div>
+</body>
+</html>
